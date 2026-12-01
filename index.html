@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <meta name="theme-color" content="#f7f7fb">
+        <title>
+            Clubhouse Admin · College Event Project
+        </title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body data-kind="organizer">
+        <header class="top">
+            <div class="wrap topin">
+                <a class="brand" href="index.html">
+                    <span class="brandicon">
+                        ▤
+                    </span>
+                    Clubhouse Admin
+                </a>
+                <a class="navhome" href="index.html">
+                    ↻ Refresh project
+                </a>
+            </div>
+        </header>
+        <main class="wrap">
+            <section class="hero">
+                <span class="eyebrow">
+                    YOUR EVENT, ALL IN ONE PLACE
+                </span>
+                <h1>
+                    Organizer Dashboard
+                </h1>
+                <p>
+                    Create an event and get a quick view of registrations and capacity.
+                </p>
+            </section>
+            <div class="content">
+                <section class="metrics">
+                    <article class="metric">
+                        <small>
+                            EVENTS THIS TERM
+                        </small>
+                        <b data-total-events>
+                            05
+                        </b>
+                        <span>
+                            Across 5 clubs
+                        </span>
+                    </article>
+                    <article class="metric">
+                        <small>
+                            TOTAL REGISTRATIONS
+                        </small>
+                        <b data-total-regs>
+                            760
+                        </b>
+                        <span>
+                            Students getting involved
+                        </span>
+                    </article>
+                    <article class="metric">
+                        <small>
+                            VOLUNTEERS NEEDED
+                        </small>
+                        <b>
+                            18
+                        </b>
+                        <span>
+                            Across upcoming events
+                        </span>
+                    </article>
+                </section>
+                <section class="organizer-layout">
+                    <article class="panel">
+                        <span class="eyebrow">
+                            ADD SOMETHING TO THE CALENDAR
+                        </span>
+                        <h2>
+                            Create an event
+                        </h2>
+                        <form data-form="create">
+                            <div class="form-grid">
+                                <label>
+                                    Event title
+                                    <input required name="title" placeholder="e.g. Sketch & Sip">
+                                </label>
+                                <label>
+                                    Host club
+                                    <input required name="club" placeholder="e.g. Design Society">
+                                </label>
+                                <label>
+                                    Date
+                                    <input required name="date" type="date">
+                                </label>
+                                <label>
+                                    Venue
+                                    <select name="venue">
+                                        <option>
+                                            Innovation Lab
+                                        </option>
+                                        <option>
+                                            Main Auditorium
+                                        </option>
+                                        <option>
+                                            Central Lawn
+                                        </option>
+                                        <option>
+                                            Amphitheatre
+                                        </option>
+                                        <option>
+                                            Sports Ground
+                                        </option>
+                                    </select>
+                                </label>
+                                <label>
+                                    Capacity
+                                    <input required name="capacity" type="number" min="1" value="50">
+                                </label>
+                                <label>
+                                    Category
+                                    <select name="category">
+                                        <option>
+                                            Workshop
+                                        </option>
+                                        <option>
+                                            Music
+                                        </option>
+                                        <option>
+                                            Technology
+                                        </option>
+                                        <option>
+                                            Community
+                                        </option>
+                                        <option>
+                                            Sports
+                                        </option>
+                                    </select>
+                                </label>
+                            </div>
+                            <label>
+                                Short description
+                                <textarea name="description" placeholder="What will students get to do?">
+                                </textarea>
+                            </label>
+                            <button class="button">
+                                Publish event ✦
+                            </button>
+                        </form>
+                    </article>
+                    <article class="panel">
+                        <span class="eyebrow">
+                            ON THE CALENDAR
+                        </span>
+                        <h2>
+                            Upcoming events
+                        </h2>
+                        <div data-organizer-events>
+                        </div>
+                    </article>
+                </section>
+            </div>
+        </main>
+        <footer class="wrap foot">
+            College Event Management · Student mini project · Demo data
+        </footer>
+        <script src="app.js">
+        </script>
+    </body>
+</html>
